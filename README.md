@@ -37,3 +37,7 @@ The simulator uses a fixed-route additive-latency model with synthetic error pro
 
 ## Public release
 Choose a license only after verifying rights to release the artifact. The repository URL in the manuscript is a placeholder. Upload only after the author has reviewed the files. Archive a versioned release in a persistent repository if feasible and cite its DOI in the paper.
+
+## Release Information
+
+Version 1.0.0 — Initial release of the research reproducibility artifact.
