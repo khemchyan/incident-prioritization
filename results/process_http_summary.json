@@ -1,0 +1,31 @@
+{
+  "scenarios": 12,
+  "repetitions": 3,
+  "end_user_executions": 6912,
+  "service_calls": 22116,
+  "slo_ms": 35,
+  "negative_contrasts": 0,
+  "processes": 6,
+  "groups": {
+    "('net', 'mean')": {
+      "decoy": 0.0,
+      "delay+error": 0.029513888888888888,
+      "error": 0.1875
+    },
+    "('net', 'std')": {
+      "decoy": 0.0,
+      "delay+error": 0.02355706933964868,
+      "error": 0.10096262863531429
+    },
+    "('status_net', 'mean')": {
+      "decoy": 0.0,
+      "delay+error": 0.029513888888888888,
+      "error": 0.1909722222222222
+    },
+    "('status_net', 'std')": {
+      "decoy": 0.0,
+      "delay+error": 0.02355706933964868,
+      "error": 0.09714424310402531
+    }
+  }
+}

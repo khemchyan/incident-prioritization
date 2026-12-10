@@ -1,0 +1,22 @@
+{
+  "scenarios": 30,
+  "prefix_per_scenario": 32,
+  "future_per_policy": 48,
+  "repetitions": 2,
+  "slo_ms": 25,
+  "concurrency": 6,
+  "end_user_executions": 12480,
+  "service_calls": 39294,
+  "calibration_calls": 120,
+  "prefix_executions": 960,
+  "future_executions": 11520,
+  "baseline_local_ms": [
+    1.5472467,
+    1.53166345,
+    1.6045394000000002,
+    1.5393691000000003,
+    1.4341818,
+    1.4538915000000001
+  ],
+  "negative_targets": 0
+}

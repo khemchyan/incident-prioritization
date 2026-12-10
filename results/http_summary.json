@@ -1,0 +1,16 @@
+{
+  "scenarios": 6,
+  "replicates": 2,
+  "requests": 1728,
+  "http_service_calls": 7712,
+  "slo_ms": 30,
+  "concurrency": 4,
+  "request_per_policy": 36,
+  "injected_mean_net": 0.10532407407407407,
+  "decoy_mean_net": -0.01388888888888889,
+  "decoy_mean_absolute": 0.018518518518518517,
+  "negative_contrasts": 5,
+  "top_candidate_agreement": 6,
+  "runtime_seconds": 10.748279180000054,
+  "aiohttp": "3.13.3"
+}
