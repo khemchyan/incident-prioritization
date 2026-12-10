@@ -1,6 +1,6 @@
 # Counterfactual impact-aware incident prioritization
 
-Research artifact associated with the manuscript by Artak Khemchyan, National Polytechnic University of Armenia (ORCID 0009-0008-3271-1903). Author verification and public release are pending. This archive uses generated workloads only. No production or third-party benchmark data are included.
+Research artifact associated with the manuscript by Artak Khemchyan, National Polytechnic University of Armenia (ORCID 0009-0008-3271-1903). The research artifact is publicly available as a versioned release. Independent scientific verification and author approval are required before manuscript submission. This archive uses generated workloads only. No production or third-party benchmark data are included.
 
 ## Reproduction
 Python 3.13 and the versions in `requirements.txt` were used. Create a virtual environment, install requirements, and run from this directory. The archived results can be audited without executing the experiments. Preserve a copy of the archived results before rerunning because scripts write outputs in place.
@@ -35,9 +35,13 @@ The first two experiments are computational simulations. The subsequent four scr
 ## Key limitations
 The simulator uses a fixed-route additive-latency model with synthetic error processes and idealized candidate sets. The HTTP applications are custom, local, and sleep/status-fault based. No independent microservice benchmark or production deployment was executed. The transfer model performed worse than error count in both real-execution policy tests. Local calibration matched error count, not surpassed it. These are essential findings, not excluded results. All studies are exploratory. Independent validation and author approval are required before submission.
 
-## Public release
-Choose a license only after verifying rights to release the artifact. The repository URL in the manuscript is a placeholder. Upload only after the author has reviewed the files. Archive a versioned release in a persistent repository if feasible and cite its DOI in the paper.
+## Public Release
 
-## Release Information
+Version 1.0.0 — Initial release of the
+research reproducibility artifact.
 
-Version 1.0.0 — Initial release of the research reproducibility artifact.
+The research artifact is publicly available at:
+https://github.com/khemchyan/incident-prioritization/releases/tag/v1.0.0
+
+Author: Artak Khemchyan
+ORCID: 0009-0008-3271-1903
